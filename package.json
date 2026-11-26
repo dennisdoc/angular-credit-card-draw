@@ -4,7 +4,7 @@
   "description": "A customizable credit card component for Angular",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dennisdoc/angular2-credit-card-draw.git"
+    "url": "git+https://github.com/dennisdoc/angular-credit-card-draw.git"
   },
   "author": {
     "name": "Dennis Oliveira Cremasco",
@@ -16,7 +16,7 @@
   ],
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/dennisdoc/angular2-credit-card-draw/issues"
+    "url": "https://github.com/dennisdoc/angular-credit-card-draw/issues"
   },
   "scripts": {
     "build": "ng-packagr -p ng-package.json",
