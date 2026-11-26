@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  id-token: write
 
 jobs:
   publish:
@@ -19,6 +20,8 @@ jobs:
           node-version: 22
           registry-url: https://registry.npmjs.org
 
+      - run: npm install --global 'npm@^11.5.1'
+
       - run: |
           VERSION="${GITHUB_REF_NAME#v}"
           CURRENT_VERSION=$(node -p "require('./package.json').version")
@@ -27,6 +30,4 @@ jobs:
           fi
           npm ci
           npm run build
-          npm publish ./dist/angular2-credit-card-draw --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          npm publish ./dist/angular2-credit-card-draw --access public --provenance
