@@ -25,28 +25,28 @@
     "build-storybook": "storybook build"
   },
   "peerDependencies": {
-    "@angular/common": "^21.0.0",
-    "@angular/core": "^21.0.0",
+    "@angular/common": "^22.0.0",
+    "@angular/core": "^22.0.0",
     "rxjs": "^7.4.0"
   },
   "devDependencies": {
-    "@angular/common": "^21.0.0",
-    "@angular/animations": "^21.0.0",
-    "@angular/build": "^21.0.0",
-    "@angular/cli": "^21.0.0",
-    "@angular/compiler": "^21.0.0",
-    "@angular/compiler-cli": "^21.0.0",
-    "@angular/core": "^21.0.0",
-    "@angular/platform-browser": "^21.0.0",
-    "@analogjs/vite-plugin-angular": "^2.9.1",
+    "@angular/common": "^22.3.2",
+    "@angular/animations": "^22.3.2",
+    "@angular/build": "^22.3.2",
+    "@angular/cli": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/compiler-cli": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
+    "@analogjs/vite-plugin-angular": "^3.2.1",
     "@storybook/addon-docs": "^10.6.3",
     "@storybook/angular-vite": "^10.6.3",
     "storybook": "^10.6.3",
-    "vite": "^8.0.0",
-    "ng-packagr": "^21.0.0",
+    "vite": "^8.4.5",
+    "ng-packagr": "^22.3.0",
     "rxjs": "^7.4.0",
     "tslib": "^2.3.0",
-    "typescript": "~5.9.2"
+    "typescript": "~6.0.3"
   },
   "overrides": {
     "pacote": "22.0.2",
