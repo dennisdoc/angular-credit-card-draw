@@ -4,9 +4,9 @@ A customizable, animated credit card preview component for Angular.
 
 ## Angular version and upgrade notes
 
-This release uses Angular 21 and is distributed as a compiled Angular library.
-It requires Angular `^21.0.0` (`@angular/core` and `@angular/common`) and RxJS
-`^7.4.0`. Use a Node.js version supported by Angular 21 when developing or
+This release uses Angular 22 and is distributed as a compiled Angular library.
+It requires Angular `^22.0.0` (`@angular/core` and `@angular/common`) and RxJS
+`^7.4.0`. Use a Node.js version supported by Angular 22 when developing or
 building the library.
 
 The Angular 2-era Gulp, Typings, and TSLint build has been replaced with
@@ -15,7 +15,7 @@ existing input names are retained. `CardDraw` is now standalone and can be
 imported directly; `CardModule` is still exported for applications that use
 NgModules.
 
-Install the package in an Angular 21 application:
+Install the package in an Angular 22 application:
 
 ```bash
 npm install angular2-credit-card-draw
